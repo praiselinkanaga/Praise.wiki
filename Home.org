@@ -1,4 +1,4 @@
-Welcome to the Praise wiki!
+
         Eclipse is an open source Integrated Development Environment.It is widely used for java application.It contain a base work space and an extensible plugin system for customizing the environment.It may also used to develop applications in other programming language through plugin including c,c++,java script and so on.Now a days 48.3% of companies are using Eclipse. Eclipse is an IDE that run on java VM. It requires only JRE. We are planning to develop java application , we need JDK because JRE runs java application but JDK includes library sources a number of other tools you likely will need to develop Java applications. 
          MVC- Model View Controller. It is a design pattern that separates the business logic, presentation logic and data. Controller acts as an interface between View and Model. Controller intercepts all the incoming requests. Model represents the state of the application (java bean). View represents the presention (jsp pages).
          The web.xml file is the deployment descriptor for a Servlet-based Java web application. It declares which Servlets exist and which URLs they handle.  
